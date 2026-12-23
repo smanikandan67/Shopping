@@ -21,7 +21,8 @@ const Header = () => {
   return (
     <div>
 
-      <marquee>
+      {/* eslint-disable-next-line jsx-a11y/no-distracting-elements */}
+<marquee>
   Welcome to Shopping Zone! Latest Collections Available Here!
 </marquee>
 
