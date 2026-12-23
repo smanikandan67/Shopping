@@ -44,7 +44,7 @@ const Home = () => {
   const [products, setProducts] = useState([])
 
    useEffect(() => {
-    axios.get('https://shopping-backend-tae1.onrender.com')
+    axios.get('https://shopping-backend-tae1.onrender.com/addproducts')
       .then(res => {
         setProducts(res.data.slice(0, 8));
       })
