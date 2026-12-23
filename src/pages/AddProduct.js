@@ -24,7 +24,7 @@ const Addproduct = () => {
         console.log(Product)
     }
     const handlesubmit=()=>{
-        axios.post('http://localhost:5000/addproduct',Product)
+        axios.post('https://shopping-backend-tae1.onrender.com',Product)
         .catch(err=>console.log(err))
     }
   return (

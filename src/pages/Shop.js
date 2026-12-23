@@ -29,7 +29,7 @@ const Shop = () => {
   }, [searchParams])
 
   useEffect(() => {
-    fetch('http://localhost:5000/addproducts')
+    fetch('https://shopping-backend-tae1.onrender.com')
       .then(res => res.json())
       .then(data => setProducts(data))
       .catch(err => console.log(err))
