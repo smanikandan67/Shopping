@@ -1,0 +1,10 @@
+.textfield{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    margin-bottom: 4%;
+    margin-top: 2%;
+}
+.buttontextfield{
+    text-align: center;
+}
